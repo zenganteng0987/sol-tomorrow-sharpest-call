@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/zenganteng0987/sol-tomorrow-sharpest-call/rank.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
 [![reward](https://make.fun/badge/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4/zenganteng0987/sol-tomorrow-sharpest-call/reward.svg)](https://make.fun/bounty/u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-sol-tomorrow-the-sharpest-one-line-call-a809fbd4)
 
-One exact SOL/USD call for tomorrow in a single sentence: a $59.40 close on Dec 10, driven by sellers defending today's $63.27 high and late perp longs unwinding after chasing the 5.7% bounce.
+A single exact SOL/USD call in one sentence: a $59.85 close on Dec 10, as core CPI at 2.9% y/y revives rate-cut doubts and perp longs who chased $63.27 unwind toward $58.88.
 
 ## Run it
 
