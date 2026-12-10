@@ -1,14 +1,14 @@
 from pathlib import Path
 
-LEVEL = "$60.35"
+CALL = "$60.35"
 DAY = "Dec 10"
-CATALYST = "2.9% core CPI after the Fed hike"
-MECHANISM = "caps relief under $63.27"
-FLOOR = "with $60.11 support holding perp unwinds above $58.63"
+CATALYST = "Dec 8's $12.2M ETF outflow"
+LEVEL = "after a $63.27 rejection"
+MECHANISM = "leaves trapped perp longs fading toward $59.94 support"
 
 
 def sentence() -> str:
-    return f"SOL closes {DAY} at {LEVEL}: {CATALYST} {MECHANISM}, {FLOOR}."
+    return f"SOL closes {DAY} at {CALL}: {CATALYST} {LEVEL} {MECHANISM}."
 
 
 def main() -> None:
