@@ -1,19 +1,20 @@
 from pathlib import Path
 
-CALL = "SOL closes Dec 10 at $59.85"
-CATALYST = "core CPI at 2.9% y/y revives rate-cut doubts"
-FLOW = "forcing perp longs who chased $63.27 to unwind toward $58.88"
+LEVEL = "$60.35"
+DAY = "Dec 10"
+CATALYST = "2.9% core CPI after the Fed hike"
+MECHANISM = "caps relief under $63.27"
+FLOOR = "with $60.11 support holding perp unwinds above $58.63"
 
 
-def build_entry() -> str:
-    sentence = f"{CALL}: {CATALYST}, {FLOW}."
-    return sentence
+def sentence() -> str:
+    return f"SOL closes {DAY} at {LEVEL}: {CATALYST} {MECHANISM}, {FLOOR}."
 
 
 def main() -> None:
-    target = Path("/output/entry.txt")
-    target.parent.mkdir(parents=True, exist_ok=True)
-    target.write_text(build_entry(), encoding="utf-8")
+    out = Path("/output/entry.txt")
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_text(sentence(), encoding="utf-8")
 
 
 if __name__ == "__main__":
